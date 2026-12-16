@@ -1,4 +1,4 @@
-# Enterprise Agentic RAG (Scalable Pipeline)
+# NexusRAG (Scalable Pipeline)
 
 A production-grade, enterprise-level RAG system built with **LangGraph**, **Groq API**, and **Gemini Embeddings**. The system distinguishes between technical "True Data" and random "Noisy Data" using semantic re-ranking, history-aware planning, and NeMo Guardrails for input/output safety.
 
@@ -10,7 +10,7 @@ A production-grade, enterprise-level RAG system built with **LangGraph**, **Groq
 - **Enterprise Search**: Qdrant Cloud for high-performance vector search + FlashRank for local semantic reranking.
 - **Gemini Embeddings**: Google `gemini-embedding-2-preview` (3072-dim) via `langchain-google-genai`.
 - **Local Document Parsing**: PDF, HTML, TXT, DOCX, PPTX parsed entirely on-device — no external OCR service.
-- **Observability**: Full trace nesting with **Pydantic Logfire** and **LangSmith** across every agent node.
+- **Observability**: Full trace nesting with **LangSmith** across every agent node.
 - **Evaluation Suite**: RAGAS-powered eval pipeline (6 metrics) with a dedicated Streamlit demo app.
 
 ---
